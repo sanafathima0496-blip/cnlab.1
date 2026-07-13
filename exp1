@@ -1,0 +1,83 @@
+tech@programminglab-55:~$ sudo iftop -i etho
+[sudo] password for mtech: 
+sudo: iftop: command not found
+mtech@programminglab-55:~$ sudo apt install iftop
+Reading package lists... Done
+Building dependency tree       
+Reading state information... Done
+The following packages were automatically installed and are no longer required:
+  apt-clone archdetect-deb dmraid gir1.2-goa-1.0 gir1.2-timezonemap-1.0
+  gir1.2-xkl-1.0 kpartx kpartx-boot libdebian-installer4 libdmraid1.0.0.rc16
+  libftech@programminglab-55:~$ sudo iftop -i etho
+[sudo] password for mtech: 
+sudo: iftop: command not found
+mtech@programminglab-55:~$ sudo apt install iftop
+Reading package lists... Done
+Building dependency tree       
+Reading state information... Done
+The following packages were automatically installed and are no longer required:
+  apt-clone archdetect-deb dmraid gir1.2-goa-1.0 gir1.2-timezonemap-1.0
+  gir1.2-xkl-1.0 kpartx kpartx-boot libdebian-installer4 libdmraid1.0.0.rc16
+  libfwupdplugin1 libtimezonemap-data libtimezonemap1 libxmlb1
+  linux-headers-oem-20.04c linux-image-oem-20.04c python3-icu python3-pam
+  rdate
+Use 'sudo apt autoremove' to remove them.
+The following NEW packages will be installed:
+  iftop
+0 upgraded, 1 newly installed, 0 to remove and 55 not upgraded.
+Need to get 36.3 kB of archives.
+After this operation, 95.2 kB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu focal/universe amd64 iftop amd64 1.0~pre4-6build1 [36.3 kB]
+Fetched 36.3 kB in 1s (55.4 kB/s)
+Selecting previously unselected package iftop.
+(Reading database ... 221560 files and directories currently installed.)
+Preparing to unpack .../iftop_1.0~pre4-6build1_amd64.deb ...
+Unpacking iftop (1.0~pre4-6build1) ...
+Setting up iftop (1.0~pre4-6build1) ...
+Processing triggers for man-db (2.9.1-1) ...
+mtech@programminglab-55:~$ sudo iftop -i etho
+interface: etho
+Error getting hardware address for interface: etho
+ioctl(SIOCGIFHWADDR): No such device
+pcap_open_live(etho): etho: No such device exists (SIOCGIFHWADDR: No such device)
+mtech@programminglab-55:~$ sudo iftop -i eth0
+interface: eth0
+Error getting hardware address for interface: eth0
+ioctl(SIOCGIFHWADDR): No such device
+pcap_open_live(eth0): eth0: No such device exists (SIOCGIFHWADDR: No such device)
+mtech@programminglab-55:~$ ip link show
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+2: enp1s0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP mode DEFAULT group default qlen 1000
+    link/ether 6c:3c:8c:08:47:e9 brd ff:ff:ffwupdplugin1 libtimezonemap-data libtimezonemap1 libxmlb1
+  linux-headers-oem-20.04c linux-image-oem-20.04c python3-icu python3-pam
+  rdate
+Use 'sudo apt autoremove' to remove them.
+The following NEW packages will be installed:
+  iftop
+0 upgraded, 1 newly installed, 0 to remove and 55 not upgraded.
+Need to get 36.3 kB of archives.
+After this operation, 95.2 kB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu focal/universe amd64 iftop amd64 1.0~pre4-6build1 [36.3 kB]
+Fetched 36.3 kB in 1s (55.4 kB/s)
+Selecting previously unselected package iftop.
+(Reading database ... 221560 files and directories currently installed.)
+Preparing to unpack .../iftop_1.0~pre4-6build1_amd64.deb ...
+Unpacking iftop (1.0~pre4-6build1) ...
+Setting up iftop (1.0~pre4-6build1) ...
+Processing triggers for man-db (2.9.1-1) ...
+mtech@programminglab-55:~$ sudo iftop -i etho
+interface: etho
+Error getting hardware address for interface: etho
+ioctl(SIOCGIFHWADDR): No such device
+pcap_open_live(etho): etho: No such device exists (SIOCGIFHWADDR: No such device)
+mtech@programminglab-55:~$ sudo iftop -i eth0
+interface: eth0
+Error getting hardware address for interface: eth0
+ioctl(SIOCGIFHWADDR): No such device
+pcap_open_live(eth0): eth0: No such device exists (SIOCGIFHWADDR: No such device)
+mtech@programminglab-55:~$ ip link show
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+2: enp1s0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP mode DEFAULT group default qlen 1000
+    link/ether 6c:3c:8c:08:47:e9 brd ff:ff:ff
